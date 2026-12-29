@@ -3,8 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yusya Bakery — Lezatnya Selalu di Hati</title>
-    <meta name="description" content="Pastry premium berlapis renyah dengan isian melimpah: Bolen Ubi Ungu, Chocoroll, dan Cheeseroll khas Mojosongo, Surakarta. Lengkap dengan daftar harga dan foto produk asli.">
+    <title>Bolen Ubi Ungu Solo | Yusya Bakery Mojosongo</title>
+    <meta name="description" content="Bolen ubi ungu Solo, renyah berlapis. Ada juga chocoroll dan cheeseroll. Pre-order H-1 di Mojosongo, Surakarta. Pesan via WhatsApp.">
+    <link rel="canonical" href="https://jasadigital777.github.io/yusyabakery/">
+
+    <!-- Favicon (logo.png satu folder dengan index.html) -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <meta name="theme-color" content="#421853">
+
+    <!-- Pratinjau saat link dibagikan di WhatsApp / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Bolen Ubi Ungu Solo | Yusya Bakery">
+    <meta property="og:description" content="Pastry berlapis renyah khas Mojosongo. Pre-order H-1 via WhatsApp.">
+    <meta property="og:url" content="https://jasadigital777.github.io/yusyabakery/">
+    <meta property="og:image" content="https://jasadigital777.github.io/yusyabakery/produktray.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Data terstruktur bisnis lokal -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Yusya Bakery",
+      "url": "https://jasadigital777.github.io/yusyabakery/",
+      "image": "https://jasadigital777.github.io/yusyabakery/produktray.png",
+      "logo": "https://jasadigital777.github.io/yusyabakery/logo.png",
+      "telephone": "+62882007505009",
+      "priceRange": "Rp35.000 - Rp45.000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mojosongo, Jebres",
+        "addressLocality": "Surakarta",
+        "addressRegion": "Jawa Tengah",
+        "addressCountry": "ID"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      }
+    }
+    </script>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -60,13 +102,13 @@
                 <img src="logo.png" alt="Yusya Bakery Logo" class="w-11 h-11 object-contain group-hover:scale-105 transition" onerror="this.onerror=null; this.src='https://placehold.co/100x100/421853/ffffff?text=YB';">
                 <div class="flex flex-col">
                     <span class="font-serif font-extrabold text-brand-800 text-lg leading-none">Yusya</span>
-                    <span class="text-[9px] font-bold tracking-[0.25em] text-gold-500 mt-1">BAKERY</span>
+                    <span class="text-[9px] font-bold tracking-[0.25em] text-[#8a6a0f] mt-1">BAKERY</span>
                 </div>
             </a>
 
             <!-- Desktop Nav -->
             <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-gray-600">
-                <a href="#home" class="hover:text-brand-700 transition font-semibold text-brand-800">Home</a>
+                <a href="#home" class="hover:text-brand-700 transition">Home</a>
                 <a href="#tentang" class="hover:text-brand-700 transition">Tentang</a>
                 <a href="#produk" class="hover:text-brand-700 transition">Menu & Harga</a>
                 <a href="#keunggulan" class="hover:text-brand-700 transition">Keunggulan</a>
@@ -99,7 +141,7 @@
     </header>
 
     <main>
-        <section id="home" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-br from-amber-50/50 via-[#fffaf1] to-purple-50/50">
+        <section id="home" class="relative pt-28 pb-16 md:pt-32 md:pb-20 overflow-hidden bg-gradient-to-br from-amber-50/50 via-[#fffaf1] to-purple-50/50">
             <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
                 <div class="space-y-6 text-center md:text-left">
                     <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
@@ -107,6 +149,7 @@
                     </div>
                     
                     <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-extrabold text-brand-950 leading-tight">
+                        <span class="block text-lg md:text-xl font-sans font-bold text-brand-700 mb-3">Bolen Ubi Ungu Solo</span>
                         Sekali Coba, <br>
                         <span class="text-brand-700 italic font-normal">Susah Berhenti.</span>
                     </h1>
@@ -117,14 +160,14 @@
 
                     <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2">
                         <a href="#produk" class="w-full sm:w-auto bg-brand-800 hover:bg-brand-700 text-white font-bold px-8 py-4 rounded-full shadow-xl shadow-brand-800/20 text-center transform hover:-translate-y-1 transition">
-                            Lihat Menu & Harga →
+                            Lihat Menu — mulai Rp 35.000 →
                         </a>
                         <a href="#tentang" class="w-full sm:w-auto bg-white hover:bg-gray-50 border border-gray-200 text-brand-800 font-bold px-8 py-4 rounded-full text-center transition shadow-sm">
                             Cerita Kami
                         </a>
                     </div>
 
-                    <div class="pt-6 border-t border-gray-200/60 flex items-center justify-center md:justify-start gap-8 text-xs text-gray-500 font-medium">
+                    <div class="pt-6 border-t border-gray-200/60 flex items-center justify-center md:justify-start gap-8 text-sm text-gray-600 font-medium">
                         <div class="flex items-center gap-2">
                             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                             <span>Freshly Baked by Order (H-1)</span>
@@ -137,14 +180,13 @@
                 <div class="relative flex items-center justify-center">
                     <div class="absolute w-72 h-72 md:w-96 md:h-96 rounded-full bg-purple-200/40 blur-3xl -z-10"></div>
                     <div class="relative w-full max-w-lg aspect-[4/3] rounded-[2.5rem] bg-gradient-to-tr from-brand-100 to-amber-100 p-3 shadow-2xl border border-white/80 overflow-hidden group">
-                        <img src="produktray.png" alt="Yusya Bakery Assorted Tray" class="w-full h-full object-cover rounded-[2rem] transform group-hover:scale-105 transition duration-700" onerror="this.onerror=null; this.src='https://placehold.co/600x450/421853/ffffff?text=Yusya+Assortment';">
+                        <img src="produktray.png" alt="Bolen ubi ungu Solo, chocoroll, dan cheeseroll Yusya Bakery" class="w-full h-full object-cover rounded-[2rem] transform group-hover:scale-105 transition duration-700" onerror="this.onerror=null; this.src='https://placehold.co/600x450/421853/ffffff?text=Yusya+Assortment';">
                         
                         <div class="absolute bottom-6 left-6 bg-white/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-lg border border-white animate-float">
                             <div class="flex items-center gap-3">
                                 <span class="text-2xl">✨</span>
                                 <div>
                                     <strong class="block text-brand-900 text-xs font-bold">Cocok untuk hantaran & oleh-oleh</strong>
-                                    <small class="text-gray-500 text-[10px]"></small>
                                 </div>
                             </div>
                         </div>
@@ -221,10 +263,10 @@
                                 <span class="absolute top-4 left-4 bg-gold-400 text-brand-950 font-black text-[10px] px-3 py-1 rounded-full uppercase tracking-wider z-10 shadow-sm">
                                     Best Seller ✦
                                 </span>
-                                <img src="bolenbelah.png" alt="Bolen Ubi Ungu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x450/421853/ffffff?text=Bolen+Ubi+Ungu';">
+                                <img src="bolenbelah.png" alt="Bolen ubi ungu Solo dari Yusya Bakery" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x450/421853/ffffff?text=Bolen+Ubi+Ungu';">
                             </div>
                             <div class="p-6">
-                                <span class="text-[11px] font-extrabold tracking-widest text-gold-500 uppercase">SIGNATURE PASTRY</span>
+                                <span class="text-[11px] font-extrabold tracking-widest text-[#8a6a0f] uppercase">SIGNATURE PASTRY</span>
                                 <h3 class="font-serif text-2xl font-bold text-brand-900 mt-1 mb-2">Bolen Ubi Ungu</h3>
                                 <p class="text-gray-600 text-sm leading-relaxed mb-4">
                                     Kulit pastry renyah berlapis-lapis berisi ubi ungu pilihan yang lembut, manis alami, dan sangat legit di mulut.
@@ -237,7 +279,7 @@
                         </div>
                         <div class="p-6 pt-0 flex items-center justify-between border-t border-gray-100 mt-4">
                             <div>
-                                <span class="text-[11px] text-gray-400 block">Karakter</span>
+                                <span class="text-[11px] text-gray-600 block">Karakter</span>
                                 <strong class="text-brand-800 text-sm font-bold">Manis & Legit</strong>
                             </div>
                             <a href="https://wa.me/62882007505009?text=Halo%20Yusya%20Bakery,%20saya%20tertarik%20pesan%20Bolen%20Ubi%20Ungu%20(Rp%2035.000)." target="_blank" class="bg-brand-800 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full text-xs font-bold transition shadow-md">
@@ -256,7 +298,7 @@
                                 <img src="chocoroll.png" alt="Chocoroll" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x450/421853/ffffff?text=Chocoroll';">
                             </div>
                             <div class="p-6">
-                                <span class="text-[11px] font-extrabold tracking-widest text-gold-500 uppercase">CHOCOLATE FUSION</span>
+                                <span class="text-[11px] font-extrabold tracking-widest text-[#8a6a0f] uppercase">CHOCOLATE FUSION</span>
                                 <h3 class="font-serif text-2xl font-bold text-brand-900 mt-1 mb-2">Chocoroll</h3>
                                 <p class="text-gray-600 text-sm leading-relaxed mb-4">
                                     Gulungan pastry renyah bertabur meises dengan isian cokelat pekat berkualitas tinggi yang lumer seketika di lidah.
@@ -269,7 +311,7 @@
                         </div>
                         <div class="p-6 pt-0 flex items-center justify-between border-t border-gray-100 mt-4">
                             <div>
-                                <span class="text-[11px] text-gray-400 block">Karakter</span>
+                                <span class="text-[11px] text-gray-600 block">Karakter</span>
                                 <strong class="text-brand-800 text-sm font-bold">Rich & Cokelat</strong>
                             </div>
                             <a href="https://wa.me/62882007505009?text=Halo%20Yusya%20Bakery,%20saya%20tertarik%20pesan%20Chocoroll%20(Rp%2045.000)." target="_blank" class="bg-brand-800 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full text-xs font-bold transition shadow-md">
@@ -288,7 +330,7 @@
                                 <img src="cheseeroll.png" alt="Cheeseroll" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x450/421853/ffffff?text=Cheeseroll';">
                             </div>
                             <div class="p-6">
-                                <span class="text-[11px] font-extrabold tracking-widest text-gold-500 uppercase">SAVORY CHEESE</span>
+                                <span class="text-[11px] font-extrabold tracking-widest text-[#8a6a0f] uppercase">SAVORY CHEESE</span>
                                 <h3 class="font-serif text-2xl font-bold text-brand-900 mt-1 mb-2">Cheeseroll</h3>
                                 <p class="text-gray-600 text-sm leading-relaxed mb-4">
                                     Pastry gurih berlapis dengan isian keju melimpah yang memberikan sensasi creamy serta asin gurih yang sangat nagih.
@@ -301,7 +343,7 @@
                         </div>
                         <div class="p-6 pt-0 flex items-center justify-between border-t border-gray-100 mt-4">
                             <div>
-                                <span class="text-[11px] text-gray-400 block">Karakter</span>
+                                <span class="text-[11px] text-gray-600 block">Karakter</span>
                                 <strong class="text-brand-800 text-sm font-bold">Creamy & Gurih</strong>
                             </div>
                             <a href="https://wa.me/62882007505009?text=Halo%20Yusya%20Bakery,%20saya%20tertarik%20pesan%20Cheeseroll%20(Rp%2045.000)." target="_blank" class="bg-brand-800 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full text-xs font-bold transition shadow-md">
@@ -470,7 +512,7 @@
             </div>
         </div>
 
-        <div class="border-t border-white/5 py-6 text-center text-xs text-gray-500">
+        <div class="border-t border-white/5 py-6 text-center text-xs text-gray-400">
             <div class="max-w-7xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <span>© <span id="currentYear"></span> Yusya Bakery. All rights reserved.</span>
                 <span class="text-gray-400">Lezatnya Selalu di Hati.</span>
